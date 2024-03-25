@@ -1,0 +1,20 @@
+Welcome to the SquirrelServersManager wiki!
+
+### Short term
+- [FEAT] Show list of services (docker running) on each servers
+> List, create and deploy services
+> Auto notifications when updated of service is available
+- [CHORE] Optimize front end code for "Devices" 
+- [TEST] Mock test for backend db queries
+- [CHORE] Optimise + more robust TerminalModal in client
+- [FEAT] Simple automation by "croning" a playbook
+
+### Medium term
+- [FEAT] Study implementation of Prometheus to replace in house metrics
+- [FEAT] Study implementation of SSO
+- [FEAT] Multiple users support, with roles
+- [FEAT] Study conversion to JWT auth
+- [FEAT] Update notification of SSM
+- [FEAT] SSH web terminal directly in client, "à la" HomeAssistant
+- [FEAT] Home assistant integration
+- [FEAT] Alerting system
