@@ -8,6 +8,7 @@ Welcome to the SquirrelServersManager wiki!
 - [ ] Implement Strict host validation option
 - [ ] Implement and test SSH Key based connection
 - [ ] Fix CPU logo
+- [ ] SPlit install agent, move code to playbook
 
 ### Short term
 - [ ] [FEAT] Show list of services (docker running) on each servers
