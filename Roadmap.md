@@ -6,7 +6,7 @@ Welcome to the SquirrelServersManager wiki!
 - [ ] Complete express valdiation for Device Auth
 - [ ] Inventory is not yet protected end point
 - [ ] Implement Strict host validation option
-
+- [ ] Implement and test SSH Key based connection
 
 ### Short term
 - [ ] [FEAT] Show list of services (docker running) on each servers
