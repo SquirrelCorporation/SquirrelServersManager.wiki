@@ -9,6 +9,7 @@ Welcome to the SquirrelServersManager wiki!
 - [ ] Implement and test SSH Key based connection
 - [ ] Fix CPU logo
 - [ ] SPlit install agent, move code to playbook
+- [ ] When adding a device (agent) check first if IP exists, dont let mongo throw exception
 
 ### Short term
 - [ ] [FEAT] Show list of services (docker running) on each servers
