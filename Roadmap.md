@@ -7,6 +7,7 @@ Welcome to the SquirrelServersManager wiki!
 - [ ] Inventory is not yet protected end point
 - [ ] Implement Strict host validation option
 - [ ] Implement and test SSH Key based connection
+- [ ] Fix CPU logo
 
 ### Short term
 - [ ] [FEAT] Show list of services (docker running) on each servers
