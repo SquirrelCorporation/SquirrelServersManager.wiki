@@ -1,11 +1,11 @@
 Welcome to the SquirrelServersManager wiki!
 
 ### BUGS/CHORES
-[ ] Regexp front end for IP
-[ ] Dont send Vault enc for Device Auth, manage empty fields
-[ ] Complete express valdiation for Device Auth
-[ ] Inventory is not yet protected end point
-[ ] Implement Strict host validation option
+- [ ] Regexp front end for IP
+- [ ] Dont send Vault enc for Device Auth, manage empty fields
+- [ ] Complete express valdiation for Device Auth
+- [ ] Inventory is not yet protected end point
+- [ ] Implement Strict host validation option
 
 
 ### Short term
