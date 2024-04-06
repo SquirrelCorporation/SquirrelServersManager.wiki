@@ -1,15 +1,15 @@
 Welcome to the SquirrelServersManager wiki!
 
 ### BUGS/CHORES
-- [ ] Regexp front end for IP
 - [ ] Dont send Vault enc for Device Auth, manage empty fields
 - [ ] Complete express valdiation for Device Auth
 - [ ] Inventory is not yet protected end point
 - [ ] Implement Strict host validation option
 - [ ] Implement and test SSH Key based connection
-- [ ] Fix CPU logo
 - [ ] SPlit install agent, move code to playbook
 - [ ] When adding a device (agent) check first if IP exists, dont let mongo throw exception
+- [X] Regexp front end for IP
+- [X] Fix CPU logo
 
 ### Short term
 - [ ] [FEAT] Show list of services (docker running) on each servers
