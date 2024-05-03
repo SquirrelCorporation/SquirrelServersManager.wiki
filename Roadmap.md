@@ -26,7 +26,7 @@ Welcome to the SquirrelServersManager wiki!
 - [ ] [FEAT] Study implementation of Prometheus to replace in house metrics
 - [ ] [FEAT] Study implementation of SSO
 - [ ] [FEAT] Multiple users support, with roles
-- [ ] [FEAT] Study conversion to JWT auth
+- [X] [FEAT] Study conversion to JWT auth
 - [ ] [FEAT] Update notification of SSM
 - [ ] [FEAT] SSH web terminal directly in client, "à la" HomeAssistant
 - [ ] [FEAT] Home assistant integration
