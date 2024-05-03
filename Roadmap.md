@@ -10,6 +10,7 @@ Welcome to the SquirrelServersManager wiki!
 - [ ] When adding a device (agent) check first if IP exists, dont let mongo throw exception
 - [X] Regexp front end for IP
 - [X] Fix CPU logo
+- [ ] Use pro form list/form list feature of AntD
 
 ### Short term
 - [ ] [FEAT] Show list of services (docker running) on each servers
