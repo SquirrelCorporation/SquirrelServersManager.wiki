@@ -3,17 +3,17 @@ Welcome to the SquirrelServersManager wiki!
 ### BUGS/CHORES
 - [ ] Dont send Vault enc for Device Auth, manage empty fields
 - [ ] Complete express valdiation for Device Auth
-- [ ] Inventory is not yet protected end point
 - [ ] Implement Strict host validation option
 - [ ] Implement and test SSH Key based connection
 - [ ] SPlit install agent, move code to playbook
 - [ ] When adding a device (agent) check first if IP exists, dont let mongo throw exception
 - [X] Regexp front end for IP
 - [X] Fix CPU logo
+- [X] Inventory is not yet protected end point
 - [ ] Use pro form list/form list feature of AntD
 
 ### Short term
-- [ ] [FEAT] Show list of services (docker running) on each servers
+- [X] [FEAT] Show list of services (docker running) on each servers
 > [ ] List, create and deploy services
 
 > Auto notifications when updated of service is available
