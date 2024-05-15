@@ -14,9 +14,9 @@ Welcome to the SquirrelServersManager wiki!
 
 ### Short term
 - [X] [FEAT] Show list of services (docker running) on each servers
-> [ ] List, create and deploy services
+- [ ] List, create and deploy services
 
-> Auto notifications when updated of service is available
+- [ ] Auto notifications when updated of service is available
 - [ ] [CHORE] Optimize front end code for "Devices" 
 - [ ] [TEST] Mock test for backend db queries
 - [ ] [CHORE] Optimise + more robust TerminalModal in client
