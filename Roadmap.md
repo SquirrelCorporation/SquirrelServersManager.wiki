@@ -4,13 +4,15 @@ Welcome to the SquirrelServersManager wiki!
 - [ ] Dont send Vault enc for Device Auth, manage empty fields
 - [ ] Complete express valdiation for Device Auth
 - [ ] Implement Strict host validation option
-- [ ] Implement and test SSH Key based connection
+- [X] Implement and test SSH Key based connection
 - [ ] SPlit install agent, move code to playbook
 - [ ] When adding a device (agent) check first if IP exists, dont let mongo throw exception
 - [X] Regexp front end for IP
 - [X] Fix CPU logo
 - [X] Inventory is not yet protected end point
-- [ ] Use pro form list/form list feature of AntD
+- [X] Use pro form list/form list feature of AntD
+- [ ] Fix query filter problems in some pages
+- [ ] Use API key auth for agents
 
 ### Short term
 - [X] [FEAT] Show list of services (docker running) on each servers
