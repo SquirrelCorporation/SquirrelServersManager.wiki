@@ -1,5 +1,8 @@
 Welcome to the SquirrelServersManager wiki!
 
+# Roadmap has been moved to https://github.com/orgs/SquirrelCorporation/projects/2/
+The following items will be migrated there
+
 ### BUGS/CHORES
 - [ ] Dont send Vault enc for Device Auth, manage empty fields
 - [ ] Complete express valdiation for Device Auth
